@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package user;
+
+
+/**
+ * User represents a User entity
+ */
+message User {
+  // User's ID
+  int64 id = 1;
+
+  // User's full name
+  string full_name = 2;
+
+  // User's avatarl, no required
+  string avatar_url = 3;
+}
